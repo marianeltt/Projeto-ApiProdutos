@@ -1,0 +1,57 @@
+﻿# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# User-specific files
+*.rsuser
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+*.trx
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# ASP.NET Core
+wwwroot/dist/
+wwwroot/node_modules/
+
+# Environment / local configuration
+.env
+.env.*
+!.env.example
+
+# User secrets / local settings
+appsettings.Local.json
+appsettings.Development.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Publish
+publish/
+*.publishsettings
+
+# Temporary files
+*.tmp
+*.temp
